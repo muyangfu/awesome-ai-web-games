@@ -7,12 +7,14 @@ ROOT = Path(__file__).resolve().parent.parent
 GAMES = json.loads((ROOT / "data" / "games.json").read_text(encoding="utf-8"))
 
 CATS = [
-    ("action", "Action & FPS", "动作射击"),
-    ("racing", "Racing & Flight", "竞速飞行"),
-    ("adventure", "Adventure & RPG", "开放世界 / RPG"),
     ("arcade", "Arcade & Casual", "街机休闲"),
+    ("racing", "Racing & Flight", "竞速飞行"),
+    ("action", "Action & FPS", "动作射击"),
+    ("adventure", "Adventure & RPG", "开放世界 / RPG"),
     ("puzzle", "Puzzle & Strategy", "策略塔防"),
 ]
+
+SITE_REVIEWED = "2026-11-29"
 
 def fmt_likes(n):
     if not n:
@@ -26,17 +28,17 @@ def build_en():
     creators = len({g["author"] for g in GAMES if g.get("author")})
     latest = max((g.get("added", "") for g in GAMES), default="")
     lines = [
-        "# Awesome AI Web Games",
+        "# WebgameFans — Awesome AI Web Games",
+        "",
+        f"Curated directory of **{len(GAMES)} playable Claude Fable 5.2 browser games** by **{creators} creators** — instant play, no signup, no download: https://webgame.fans/ (Updated {SITE_REVIEWED}, catalog data {latest}).",
         "",
         "[English](README.md) | [简体中文](README.zh-CN.md)",
         "",
-        f"[![Playable Games](https://img.shields.io/badge/Playable%20Games-{len(GAMES)}-624de8?style=flat-square)](https://webgame.fans)",
-        f"[![Creators](https://img.shields.io/badge/Creators-{creators}-ff8a5c?style=flat-square)](https://webgame.fans)",
-        "[![Web Directory](https://img.shields.io/badge/Web%20Version-webgame.fans-0d0d10?style=flat-square)](https://webgame.fans)",
+        f"[![Playable Games](https://img.shields.io/badge/Playable%20Games-{len(GAMES)}-624de8?style=flat-square)](https://webgame.fans/)",
+        f"[![Creators](https://img.shields.io/badge/Creators-{creators}-ff8a5c?style=flat-square)](https://webgame.fans/)",
+        "[![Web Directory](https://img.shields.io/badge/Web%20Version-webgame.fans-0d0d10?style=flat-square)](https://webgame.fans/)",
         "",
-        "> **Better browsing experience on [WebgameFans (webgame.fans)](https://webgame.fans)** — live GIF waterfall previews, instant search, genre filters, **Random Game** picker, and local **Favorites**.",
-        "",
-        f"A curated list of **{len(GAMES)} playable browser games** built with AI models (Claude, Gemini, GPT, and more) that you can open and play immediately with zero downloads. Latest update: `{latest}`.",
+        "> **Browse live GIF previews, instant search, genre filters, Random Game picker, and local Favorites on [WebgameFans](https://webgame.fans/).** Every entry links directly to the creator's own live build.",
         "",
         "## Why This List?",
         "- **Playable-only**: No video-only teasers — every link opens a live game in your browser.",
@@ -97,7 +99,9 @@ def build_zh():
     creators = len({g["author"] for g in GAMES if g.get("author")})
     latest = max((g.get("added", "") for g in GAMES), default="")
     lines = [
-        "# Awesome AI Web Games（可在线玩 AI 网页游戏精选）",
+        "# WebgameFans — Awesome AI Web Games（可在线玩 AI 网页游戏精选）",
+        "",
+        f"精选收录 **{len(GAMES)} 款**来自 **{creators} 位创作者**的 Claude Fable 5.2 可在线玩浏览器游戏，免注册免下载点开即玩：https://webgame.fans/（Updated {SITE_REVIEWED}，目录数据更新 `{latest}`）。",
         "",
         "[English](README.md) | [简体中文](README.zh-CN.md)",
         "",
@@ -105,9 +109,7 @@ def build_zh():
         f"[![创作者](https://img.shields.io/badge/创作者-{creators}位-ff8a5c?style=flat-square)](https://webgame.fans/zh)",
         "[![网页版目录](https://img.shields.io/badge/网页版体验-webgame.fans-0d0d10?style=flat-square)](https://webgame.fans/zh)",
         "",
-        "> **推荐访问网页版 [WebgameFans 中文站 (webgame.fans/zh)](https://webgame.fans/zh)** —— 支持 GIF 动态瀑布流预览、分类筛选、关键词实时搜索、**🎲 随便玩一款** 与 **★ 本地收藏夹**。",
-        "",
-        f"精选收录 **{len(GAMES)} 款**使用 AI（Claude、Gemini、GPT 等）制作、打开浏览器就能直接游玩的在线网页游戏，无需下载安装。最近更新：`{latest}`。",
+        "> **推荐访问网页版 [WebgameFans 中文站](https://webgame.fans/zh)** —— 支持 GIF 动态瀑布流预览、分类筛选、关键词实时搜索、**🎲 随便玩一款** 与 **★ 本地收藏夹**。",
         "",
         "## 榜单特色",
         "- **只收真能玩的**：过滤纯视频演示，每条链接均可直接在浏览器打开试玩。",
