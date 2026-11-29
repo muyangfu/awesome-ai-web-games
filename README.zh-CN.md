@@ -23,6 +23,14 @@
 - 街机休闲（43 款）
 - 策略塔防（4 款）
 
+### 按分类逛网页版
+
+- [动作射击类浏览器游戏](https://webgame.fans/genre/action)
+- [竞速飞行类浏览器游戏](https://webgame.fans/genre/racing)
+- [开放世界 / RPG 类浏览器游戏](https://webgame.fans/genre/adventure)
+- [街机休闲类浏览器游戏](https://webgame.fans/genre/arcade)
+- [策略塔防类浏览器游戏](https://webgame.fans/genre/puzzle)
+
 ## 动作射击
 
 | 游戏 | 简介 | 作者 | 点赞 | 链接 |

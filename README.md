@@ -23,6 +23,16 @@ A curated list of **123 playable browser games** built with AI models (Claude, G
 - [Arcade & Casual (43)](#arcade--casual)
 - [Puzzle & Strategy (4)](#puzzle--strategy)
 
+### Browse by genre on WebgameFans
+
+- [Action & FPS browser games](https://webgame.fans/genre/action)
+- [Racing & Flight browser games](https://webgame.fans/genre/racing)
+- [Adventure & RPG browser games](https://webgame.fans/genre/adventure)
+- [Arcade & Casual browser games](https://webgame.fans/genre/arcade)
+- [Puzzle & Strategy browser games](https://webgame.fans/genre/puzzle)
+
+Each genre page lists every playable build in that category, with creator credits and a Play button that opens the game in your browser.
+
 ## Action & FPS
 
 | Game | Description | Creator | Likes | Links |

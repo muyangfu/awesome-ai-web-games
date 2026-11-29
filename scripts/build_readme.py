@@ -51,6 +51,18 @@ def build_en():
         anchor = en_name.lower().replace(" & ", "--").replace(" ", "-")
         lines.append(f"- [{en_name} ({cnt})](#{anchor})")
     lines.append("")
+    lines += [
+        "### Browse by genre on WebgameFans",
+        "",
+        "- [Action & FPS browser games](https://webgame.fans/genre/action)",
+        "- [Racing & Flight browser games](https://webgame.fans/genre/racing)",
+        "- [Adventure & RPG browser games](https://webgame.fans/genre/adventure)",
+        "- [Arcade & Casual browser games](https://webgame.fans/genre/arcade)",
+        "- [Puzzle & Strategy browser games](https://webgame.fans/genre/puzzle)",
+        "",
+        "Each genre page lists every playable build in that category, with creator credits and a Play button that opens the game in your browser.",
+        "",
+    ]
 
     for key, en_name, _ in CATS:
         items = sorted([g for g in GAMES if g["category"] == key], key=lambda x: x.get("likes", 0), reverse=True)
@@ -109,6 +121,16 @@ def build_zh():
         cnt = sum(1 for g in GAMES if g["category"] == key)
         lines.append(f"- {zh_name}（{cnt} 款）")
     lines.append("")
+    lines += [
+        "### 按分类逛网页版",
+        "",
+        "- [动作射击类浏览器游戏](https://webgame.fans/genre/action)",
+        "- [竞速飞行类浏览器游戏](https://webgame.fans/genre/racing)",
+        "- [开放世界 / RPG 类浏览器游戏](https://webgame.fans/genre/adventure)",
+        "- [街机休闲类浏览器游戏](https://webgame.fans/genre/arcade)",
+        "- [策略塔防类浏览器游戏](https://webgame.fans/genre/puzzle)",
+        "",
+    ]
 
     for key, _, zh_name in CATS:
         items = sorted([g for g in GAMES if g["category"] == key], key=lambda x: x.get("likes", 0), reverse=True)
