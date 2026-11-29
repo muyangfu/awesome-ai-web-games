@@ -1,0 +1,58 @@
+name: Submit a Playable AI Web Game
+description: Suggest a live, browser-playable AI-built game for Awesome AI Web Games & WebgameFans
+title: "[Game]: "
+labels: ["submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Game Title
+      placeholder: e.g. Starry Nightrider
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Playable URL
+      description: Direct link that opens and plays in a browser without downloading an installer.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Action & FPS
+        - Racing & Flight
+        - Adventure & RPG
+        - Arcade & Casual
+        - Puzzle & Strategy
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: AI Model Used
+      placeholder: e.g. Claude Fable 5.2, Gemini, GPT...
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Creator Handle
+      placeholder: "@username"
+    validations:
+      required: true
+  - type: input
+    id: post
+    attributes:
+      label: Original Post URL (optional)
+      placeholder: https://x.com/...
+  - type: textarea
+    id: description
+    attributes:
+      label: One-sentence Description (EN / ZH)
+      placeholder: What makes this game fun or technically impressive?
+    validations:
+      required: true
